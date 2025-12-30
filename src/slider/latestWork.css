@@ -1,0 +1,19 @@
+
+
+
+.slick-prev:before,
+.slick-next:before {
+  color: #19324d !important;
+  font-size: 32px !important;
+}
+
+.slick-prev {
+  left: auto;
+  right: 70px;
+  top: -50px;
+}
+
+.slick-next {
+  right: 20px;
+  top: -50px;
+}
