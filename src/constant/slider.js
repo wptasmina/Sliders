@@ -1,0 +1,60 @@
+import { FaCode } from "react-icons/fa";
+
+export const sliderData = [
+  {
+    id: 1,
+    title: "Analytics & Marketing Intelligence",
+    category: "Marketing Strategy",
+    para: "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ex, quasi!",
+    icon: FaCode,
+    label: "READ MORE",
+  },
+  {
+    id: 2,
+    title: "Digital Campaign",
+    category: "Digital Marketing",
+    para: "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ex, quasi!",
+    icon: FaCode,
+    label: "READ MORE",
+  },
+  {
+    id: 3,
+    title: "Brand Development",
+    category: "Branding",
+    para: "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ex, quasi!",
+    icon: FaCode,
+    label: "READ MORE",
+  },
+  {
+    id: 4,
+    title: "Creative Solutions",
+    category: "Design",
+    para: "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ex, quasi!",
+    icon: FaCode,
+    label: "READ MORE",
+  },
+  {
+    id: 5,
+    title: "Industry Insights",
+    category: "Expert Opinions",
+    para: "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ex, quasi!",
+    icon: FaCode,
+    label: "READ MORE",
+  },
+  {
+    id: 6,
+    title: "Strategic Vision",
+    category: "Perspective",
+    para: "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ex, quasi!",
+    icon: FaCode,
+    label: "READ MORE",
+  },
+  {
+    id: 7,
+    title: "Engaging Social",
+    category: "Social Media",
+    para: "Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ex, quasi!",
+    icon: FaCode,
+    label: "READ MORE",
+  },
+];

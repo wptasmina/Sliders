@@ -1,12 +1,49 @@
-@import url('https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Geist:wght@100..900&display=swap");
 @import "tailwindcss";
 
-body{
-  font-family: "Geist", sans-serif;;
+body {
+  font-family: "Geist", sans-serif;
 }
-
 
 .slick-arrow:before {
   color: red;
   font-size: 50px;
 }
+.flip-slider .slick-list {
+  perspective: 1800px;
+  perspective-origin: center center;
+  overflow: visible;
+  overflow-x: clip;
+  padding-top: 20px;
+}
+.flip-slider .slick-slide,
+.flip-slider .slick-track,
+.flip-slider .slick-slide > div,
+.flip-slider .slick-slide > div > div {
+  transform-style: preserve-3d;
+  transform-origin: center center;
+}
+.flip-slider .slick-slide > div {
+  margin: 0;
+}
+.flip-slider .slide-3d {
+  transform-style: preserve-3d;
+  transition: transform 0.5s ease;
+  backface-visibility: hidden;
+}
+
+.flip-slider .slick-slide:nth-child(even) .slide-3d {
+  transform: translateZ(1px) rotateY(15deg);
+}
+
+.flip-slider .slick-slide:nth-child(odd) .slide-3d {
+  transform: translateZ(1px) rotateY(-15deg);
+}
+/* .flip-slider .slick-slide:nth-child(even) > div > div > div {
+  transform: translateZ(1px) rotateY(15deg);
+  transform-origin: center center;
+}
+.flip-slider .slick-slide:nth-child(odd) > div > div > div {
+  transform: translateZ(1px) rotateY(-15deg);
+  transform-origin: center center;
+} */
